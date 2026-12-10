@@ -27,20 +27,6 @@ wireshark-tshark-tutorial/
   LICENSE
 ```
 
-## Run it locally
-
-Open `index.html` in a browser. No server is needed.
-
-## Publish with GitHub Pages
-
-1. Create a repository named `wireshark-tshark-tutorial` and push these files to the `main` branch.
-2. Open Settings, then Pages. Under Source choose "Deploy from a branch", branch `main`, folder `/ (root)`.
-3. Save. After a minute the site appears at `https://<your-username>.github.io/wireshark-tshark-tutorial/`.
-
-## Replace the mock-ups with real screenshots
-
-The images in `assets/img/` are drawn mock-ups, not real captures. To use real screenshots, save PNG files from your own Wireshark window and change the `src` values in `wireshark.html` from `.svg` to `.png`.
-
 ## Practise safely
 
 Capture only networks you own or have written permission to test. Good places to practise: your own browsing, a ping or DNS lookup on your own machine, and the public sample captures on the Wireshark wiki.
@@ -48,11 +34,5 @@ Capture only networks you own or have written permission to test. Good places to
 ## Contributing
 
 Fixes, corrections and new examples are welcome through issues and pull requests. Keep examples general and legal to practise.
-
-## Licence
-
-This project is released under the [MIT Licence](LICENSE). You can use, copy, modify and share it, including for teaching, as long as the copyright notice stays with it.
-
-The licence covers this tutorial's text, code and drawings. It does not cover Wireshark or TShark themselves, which are separate software under the GNU GPL. "Wireshark" is a registered trademark of the Wireshark Foundation, and this project is not affiliated with or endorsed by it. For the official documentation, see wireshark.org.
 
 Author: Navachaithanya
