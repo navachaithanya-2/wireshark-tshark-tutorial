@@ -24,7 +24,6 @@ wireshark-tshark-tutorial/
     js/app.js
     img/            mock-up screenshots (SVG)
   README.md
-  LICENSE
 ```
 
 ## Practise safely
