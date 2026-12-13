@@ -1,14 +1,44 @@
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*,*::before,*::after{box-sizing:inherit}
-body{margin:0;background:var(--bg);color:var(--fg);line-height:1.65;font-size:16px}
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px)
+}
+*,*::before,*::after{
+  box-sizing:inherit
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  line-height:1.65;
+  font-size:16px
+}
 body.home{--bg:#0d1117;--fg:#e6edf3;--mut:#8b949e;--card:#161b22;--line:#30363d;--acc:#39c5cf;--code:#0d1117;--th:#1b2533;--on:#06090d;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 body.ws{--bg:#1a1d23;--fg:#e4e8ee;--mut:#9aa3b2;--card:#232830;--line:#343a44;--acc:#4c9aff;--code:#1a1d23;--th:#2b3340;--on:#06090d;font-family:"Segoe UI",system-ui,sans-serif}
 body.ts{--bg:#0b0b0b;--fg:#f1e7e7;--mut:#b09a9a;--card:#171010;--line:#4a1a1a;--acc:#ff2d2d;--code:#0b0b0b;--th:#2a1010;--on:#06090d;font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:15px}
 body.ts h1,body.ts h2,body.ts h3{font-family:inherit}
 body.ts h2::before{content:"$ ";color:var(--acc)}
-a{color:var(--acc)}
-header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:12px 24px;background:var(--card);border-bottom:2px solid var(--acc);position:sticky;top:0;z-index:5}
-.brand{font-weight:700;text-decoration:none;color:var(--fg)}
+a{
+  color:var(--acc)
+}
+header{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 24px;
+  background:var(--card);
+  border-bottom:2px solid var(--acc);
+  position:sticky;
+  top:0;
+  z-index:5
+}
+.brand{
+  font-weight:700;
+  text-decoration:none;
+  color:var(--fg)
+}
 header nav a{margin-left:16px;text-decoration:none;color:var(--mut);padding:4px 2px}
 header nav a.on,header nav a:hover{color:var(--acc);border-bottom:2px solid var(--acc)}
 .wrap{max-width:1100px;margin:0 auto;padding:24px;display:grid;grid-template-columns:170px minmax(0,1fr);gap:32px}
